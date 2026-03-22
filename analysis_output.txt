@@ -1,0 +1,253 @@
+Analyzing booking_app...                                        
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\hotel_detail.dart:315:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\hotel_detail.dart:483:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\hotel_detail.dart:515:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\hotel_detail.dart:527:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\hotel_detail.dart:686:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\hotel_detail.dart:781:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\hotel_detail.dart:925:37 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\hotelowner\hotel_detail.dart:1140:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\hotelowner\hotel_detail.dart:1170:13 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\hotel_detail.dart:1258:23 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\hotel_detail.dart:1262:11 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\hotelowner\hotel_detail.dart:1276:5 - avoid_print
+warning - The value of the field '_activeRooms' isn't used - lib\hotelowner\owner_home.dart:37:7 - unused_field
+warning - The value of the field '_dateRange' isn't used - lib\hotelowner\owner_home.dart:43:18 - unused_field
+warning - The value of the local variable 'isPaid' isn't used - lib\hotelowner\owner_home.dart:277:11 - unused_local_variable
+warning - The value of the local variable 'createdAt' isn't used - lib\hotelowner\owner_home.dart:286:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:306:61 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:326:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:327:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:349:52 - deprecated_member_use
+warning - The value of the local variable 'isPaid' isn't used - lib\hotelowner\owner_home.dart:509:11 - unused_local_variable
+warning - The value of the local variable 'bookingStatus' isn't used - lib\hotelowner\owner_home.dart:511:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:532:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:590:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:591:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:622:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:726:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:846:36 - deprecated_member_use
+warning - The value of the local variable 'amenities' isn't used - lib\hotelowner\owner_home.dart:1007:11 - unused_local_variable
+warning - The value of the local variable 'createdAt' isn't used - lib\hotelowner\owner_home.dart:1010:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1019:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1031:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1052:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1053:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1216:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1299:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1385:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1396:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1456:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1510:43 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1557:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1569:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1613:42 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1645:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1681:39 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1725:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1736:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1795:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1807:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1888:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1900:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1939:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:1940:44 - deprecated_member_use
+   info - Statements in an if should be enclosed in a block - lib\hotelowner\owner_home.dart:2010:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\hotelowner\owner_home.dart:2012:7 - curly_braces_in_flow_control_structures
+   info - Statements in an if should be enclosed in a block - lib\hotelowner\owner_home.dart:2014:7 - curly_braces_in_flow_control_structures
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:2027:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:2054:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:2081:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\hotelowner\owner_home.dart:2252:37 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2286:40 - use_build_context_synchronously
+  error - The method 'loadOwnerData' isn't defined for the type '_OwnerHomeState' - lib\hotelowner\owner_home.dart:2293:19 - undefined_method
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2295:40 - use_build_context_synchronously
+  error - The method 'loadOwnerData' isn't defined for the type '_OwnerHomeState' - lib\hotelowner\owner_home.dart:2323:7 - undefined_method
+   info - Don't invoke 'print' in production code - lib\hotelowner\owner_home.dart:2411:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\hotelowner\owner_home.dart:2451:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2452:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2483:21 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\hotelowner\owner_home.dart:2488:19 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2556:42 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2563:35 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2566:42 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2634:40 - use_build_context_synchronously
+  error - The method 'loadOwnerData' isn't defined for the type '_OwnerHomeState' - lib\hotelowner\owner_home.dart:2641:19 - undefined_method
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2643:40 - use_build_context_synchronously
+  error - The method 'loadOwnerData' isn't defined for the type '_OwnerHomeState' - lib\hotelowner\owner_home.dart:2672:7 - undefined_method
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2866:40 - use_build_context_synchronously
+  error - The method 'loadOwnerData' isn't defined for the type '_OwnerHomeState' - lib\hotelowner\owner_home.dart:2877:19 - undefined_method
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2879:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2929:40 - use_build_context_synchronously
+  error - The method 'loadOwnerData' isn't defined for the type '_OwnerHomeState' - lib\hotelowner\owner_home.dart:2936:19 - undefined_method
+   info - Don't use 'BuildContext's across async gaps - lib\hotelowner\owner_home.dart:2938:40 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\main.dart:17:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:21:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:25:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:31:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:33:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:40:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:46:5 - avoid_print
+   info - Don't invoke 'print' in production code - lib\main.dart:47:5 - avoid_print
+   info - The file name 'Favorites.dart' isn't a lower_case_with_underscores identifier - lib\pages\Favorites.dart:1:1 - file_names
+warning - The value of the field '_secondaryColor' isn't used - lib\pages\Favorites.dart:24:15 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\Favorites.dart:235:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\Favorites.dart:391:33 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\Favorites.dart:432:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\Favorites.dart:439:28 - use_build_context_synchronously
+warning - Unused import: 'package:booking_app/pages/detail_page.dart' - lib\pages\booking.dart:1:8 - unused_import
+warning - The value of the field '_accentColor' isn't used - lib\pages\booking.dart:25:15 - unused_field
+warning - The value of the local variable 'paymentStatus' isn't used - lib\pages\booking.dart:86:11 - unused_local_variable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\booking.dart:154:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\booking.dart:332:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\booking.dart:348:62 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\booking.dart:471:40 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\booking.dart:481:40 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\booking.dart:554:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\booking.dart:555:28 - use_build_context_synchronously
+warning - The value of the field '_secondaryColor' isn't used - lib\pages\bottomnav.dart:30:15 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\bottomnav.dart:41:35 - deprecated_member_use
+warning - The value of the field '_accentColor' isn't used - lib\pages\detail_page.dart:53:15 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:84:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:100:40 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:566:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:574:21 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\detail_page.dart:576:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:577:28 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:615:28 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:617:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:792:41 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\pages\detail_page.dart:858:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:941:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:948:23 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:950:30 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\detail_page.dart:958:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:959:28 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:987:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:1043:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:1074:47 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\pages\detail_page.dart:1150:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\pages\detail_page.dart:1152:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:1237:44 - deprecated_member_use
+   info - 'canLaunch' is deprecated and shouldn't be used. Use canLaunchUrl instead - lib\pages\detail_page.dart:1247:31 - deprecated_member_use
+   info - 'launch' is deprecated and shouldn't be used. Use launchUrl instead - lib\pages\detail_page.dart:1248:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:1257:44 - deprecated_member_use
+   info - 'canLaunch' is deprecated and shouldn't be used. Use canLaunchUrl instead - lib\pages\detail_page.dart:1267:31 - deprecated_member_use
+   info - 'launch' is deprecated and shouldn't be used. Use launchUrl instead - lib\pages\detail_page.dart:1268:29 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\detail_page.dart:1276:44 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:1342:28 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\detail_page.dart:1351:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\detail_page.dart:1352:28 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:156:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:220:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:234:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:314:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:316:57 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:478:38 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:524:44 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:537:47 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:541:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:572:52 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:800:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:844:56 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:858:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:880:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\home.dart:933:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\login.dart:173:50 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\login.dart:575:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\login.dart:581:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\login.dart:587:13 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\login.dart:611:11 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\onboarding.dart:123:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\onboarding.dart:208:67 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\onboarding.dart:243:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\onboarding.dart:251:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\onboarding.dart:263:30 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\onboarding.dart:387:11 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\onboarding.dart:392:11 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\onboarding.dart:418:11 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\onboarding.dart:423:11 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\onboarding.dart:428:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\onboarding.dart:429:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\onboarding.dart:448:11 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\onboarding.dart:453:11 - use_build_context_synchronously
+warning - The value of the field '_secondaryColor' isn't used - lib\pages\profile.dart:39:15 - unused_field
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\profile.dart:129:40 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\profile.dart:226:32 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:431:30 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:444:32 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:455:30 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:485:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:486:28 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:540:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:541:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:570:21 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:575:19 - avoid_print
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:636:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:637:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:668:28 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:676:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:677:28 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:704:13 - avoid_print
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:707:11 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:729:28 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\pages\profile.dart:737:7 - avoid_print
+   info - Don't use 'BuildContext's across async gaps - lib\pages\profile.dart:738:28 - use_build_context_synchronously
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\role_selection.dart:319:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\role_selection.dart:320:34 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\role_selection.dart:334:36 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\role_selection.dart:335:45 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\role_selection.dart:359:36 - deprecated_member_use
+warning - The value of the field '_selectedAmenities' isn't used - lib\pages\search.dart:33:22 - unused_field
+   info - Don't invoke 'print' in production code - lib\pages\search.dart:144:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\search.dart:385:49 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\search.dart:618:33 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\pages\search.dart:1074:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\pages\search.dart:1090:7 - avoid_print
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\sign_up.dart:298:54 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\pages\sign_up.dart:524:35 - deprecated_member_use
+   info - Don't use 'BuildContext's across async gaps - lib\pages\sign_up.dart:642:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\sign_up.dart:682:28 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\pages\sign_up.dart:690:28 - use_build_context_synchronously
+   info - Don't invoke 'print' in production code - lib\services\cloudinary_service.dart:24:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\cloudinary_service.dart:54:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\cloudinary_service.dart:56:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\cloudinary_service.dart:68:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\cloudinary_service.dart:108:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\cloudinary_service.dart:111:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\cloudinary_service.dart:128:9 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:32:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:34:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:61:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:85:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:95:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:97:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:136:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:138:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:147:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:157:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:188:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:197:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:213:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:229:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:244:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:304:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:320:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:336:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:359:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:375:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:389:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:413:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:447:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:457:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:469:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:485:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:522:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\database.dart:552:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\stripe_service.dart:30:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\stripe_service.dart:33:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\stripe_service.dart:41:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\stripe_service.dart:43:7 - avoid_print
+   info - Don't invoke 'print' in production code - lib\services\stripe_service.dart:66:7 - avoid_print
+

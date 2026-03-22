@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- === CONFIGURATION DE BASE FLUTTER === -->
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+    <key>CFBundleDisplayName</key>
+    <string>Booking App</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>booking_app</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+    <key>CFBundleSignature</key>
+    <string>????</string>
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+    
+    <!-- === ORIENTATIONS === -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    
+    <!-- === PERFORMANCE FLUTTER === -->
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+    
+    <!-- ========================================== -->
+    <!-- === CONFIGURATION STRIPE & PAIEMENTS === -->
+    <!-- ========================================== -->
+    
+    <!-- 1. PERMISSIONS RÉSEAU POUR STRIPE -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <!-- Autoriser les connexions HTTP (pour le développement) -->
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        
+        <!-- Exception pour Stripe (recommandé) -->
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>stripe.com</key>
+            <dict>
+                <key>NSIncludesSubdomains</key>
+                <true/>
+                <key>NSTemporaryExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+                <key>NSTemporaryExceptionMinimumTLSVersion</key>
+                <string>TLSv1.2</string>
+            </dict>
+        </dict>
+    </dict>
+    
+    <!-- 2. CONFIGURATION APPLE PAY -->
+    <key>NSApplePayMerchantIdentifiers</key>
+    <array>
+        <!-- Remplacez par votre identifiant Apple Pay Merchant -->
+        <string>merchant.com.yourcompany.bookingapp</string>
+    </array>
+    
+    <!-- 3. PERMISSIONS CAMERA (pour scan de cartes) -->
+    <key>NSCameraUsageDescription</key>
+    <string>Nous utilisons la caméra pour scanner votre carte de paiement</string>
+    
+    <!-- 4. SCHEMES D'URL POUR REDIRECTION STRIPE -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <!-- Pour les redirections 3D Secure -->
+                <string>stripe</string>
+                <!-- Votre schéma d'app personnalisé -->
+                <string>bookingapp</string>
+            </array>
+        </dict>
+    </array>
+    
+    <!-- 5. DÉSACTIVER BITCODE (recommandé pour Stripe) -->
+    <key>EnableBitcode</key>
+    <false/>
+    
+    <!-- 6. CONFIGURATION POUR LE SCAN DE CARTES -->
+    <key>io.flutter.embedded_views_preview</key>
+    <true/>
+    
+    <!-- 7. PERMISSIONS NOTIFICATIONS (optionnel pour webhooks) -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>fetch</string>
+        <string>remote-notification</string>
+    </array>
+    
+    <!-- 8. CONFIGURATION PRIVACY (iOS 14+) -->
+    <key>NSPrivacyAccessedAPITypes</key>
+    <array>
+        <dict>
+            <key>NSPrivacyAccessedAPIType</key>
+            <string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+            <key>NSPrivacyAccessedAPITypeReasons</key>
+            <array>
+                <string>CA92.1</string>
+            </array>
+        </dict>
+    </array>
+    
+    <!-- 9. LOCALISATION (optionnel si basé sur la localisation) -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Nous utilisons votre position pour trouver des hébergements près de vous</string>
+    
+    <!-- 10. CONFIGURATION POUR FLUTTER STRIPE -->
+    <key>FlutterStripeParams</key>
+    <dict>
+        <key>publishableKey</key>
+        <string>pk_test_xxxxxxxxxxxxxxxxxxxxxx</string>
+        <key>merchantIdentifier</key>
+        <string>merchant.com.yourcompany.bookingapp</string>
+        <key>companyName</key>
+        <string>Booking App</string>
+        <key>returnUrl</key>
+        <string>bookingapp://stripe-redirect</string>
+    </dict>
+    <key>CFBundleURLTypes</key>
+<array>
+  <dict>
+    <key>CFBundleTypeRole</key>
+    <string>Editor</string>
+    <key>CFBundleURLSchemes</key>
+    <array>
+      <string>com.googleusercontent.apps.YOUR_CLIENT_ID</string>
+    </array>
+  </dict>
+</array>
+    
+</dict>
+</plist>
